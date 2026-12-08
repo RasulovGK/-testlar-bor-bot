@@ -1,0 +1,47 @@
+[
+  {
+    "type": "mcq",
+    "subject": "Matematika",
+    "grade": 9,
+    "difficulty": "Oson",
+    "question": "2x + 6 = 14 tenglamaning ildizini toping.",
+    "options": "A) 3|B) 4|C) 5|D) 6",
+    "answer": "B"
+  },
+  {
+    "type": "mcq",
+    "subject": "Matematika",
+    "grade": 9,
+    "difficulty": "O'rta",
+    "question": "y = x^2 - 4x + 3 parabolaning uchi qaysi nuqtada?",
+    "options": "A) (2; -1)|B) (-2; 1)|C) (1; 2)|D) (4; 3)",
+    "answer": "A"
+  },
+  {
+    "type": "mcq",
+    "subject": "Matematika",
+    "grade": 9,
+    "difficulty": "Qiyin",
+    "question": "Agar x^2 + y^2 = 25 va x + y = 7 bo'lsa, xy nimaga teng?",
+    "options": "A) 10|B) 12|C) 14|D) 24",
+    "answer": "B"
+  },
+  {
+    "type": "tf",
+    "subject": "Fizika",
+    "grade": 9,
+    "difficulty": "Oson",
+    "question": "Elektr kuchlanishi voltmetr bilan o'lchanadi.",
+    "options": "",
+    "answer": "True"
+  },
+  {
+    "type": "open",
+    "subject": "Geografiya",
+    "grade": 9,
+    "difficulty": "O'rta",
+    "question": "Dengizga to'g'ridan-to'g'ri chiqish imkoniga ega bo'lmagan davlatlar qanday ataladi?",
+    "options": "",
+    "answer": "Kontinental"
+  }
+]
